@@ -1,0 +1,390 @@
+:root{
+    --maincolor:#FF305B;
+}
+#maindiv .font-color{
+    color: var(--maincolor) ;
+}
+#maindiv .font-family{
+    font-family: "Roboto", sans-serif;
+
+}
+#maindiv .font-familytwo{
+    font-family: "Source Sans 3", sans-serif;
+}
+#maindiv .carousel-indicators .carousel-btn{
+   background-color: #00000000;
+   text-indent: 0px;
+   width: 94px;
+   text-align: center;
+   margin-bottom: 30px;
+   flex-grow: 0.12;
+   flex-shrink: 0.1;
+   flex-basis:0 ;
+}
+#maindiv .carousel-indicators .carousel-btn.active{
+  color: var(--maincolor);
+} 
+#maindiv .icons {
+    margin-block: 179px;
+    font-size: 23px;
+    padding-inline: 10px;
+    color: white;
+
+}
+
+#maindiv .icons-hovend{
+    color: #ffffff;
+    padding: 5px;
+    font-size: 20px;
+}
+#maindiv .icons-hovend:hover {
+    color: var(--maincolor);
+}
+
+#maindiv .icons:hover {
+    color: var(--maincolor);
+}
+#maindiv .btn-cloho{
+    background-color: var(--maincolor);
+    color: white;
+
+}
+#maindiv .btn-cloho:hover{
+    background-color:#EC2404;
+}
+.line-header h2{
+    display: inline;
+    position: relative;
+ }
+.line-header .line3{
+    position: relative;
+    z-index: 1;
+ }
+ 
+.line-header .line3::after{
+    content: "";
+    width:30%;
+    height: 0.5px;
+    background-color: var(--maincolor);
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    margin-inline: 38%;
+    text-align: center;
+ }
+.line-header .line3::before{
+    content: "";
+    width:157px;
+    height: 0.5px;
+    background-color: var(--maincolor);
+    position: absolute;
+    bottom: -15px;
+    left: 0;
+    margin-inline: 19%;
+ }
+.line-header h2::after{
+    content: "";
+    width:30%;
+    height: 0.5px;
+    background-color: var(--maincolor);
+    position: absolute;
+    bottom: -20px;
+    left: 0;
+    margin-inline: 38%;
+    text-align: center;
+ }
+
+#maindiv .icons-col{
+    color: var(--maincolor);
+    font-size: 20px;
+}
+#maindiv .icons-des{
+    bottom:3px ;
+    left: 93%;
+}
+#maindiv .layer-image{
+    background-color: rgba(0, 0, 0, 0.7);
+    opacity: 0;
+    transition: all 0.5s;
+}
+#maindiv .layer-image:hover{
+    opacity: 1;
+}
+
+#maindiv .icons-sep{
+    color: #555555;
+    padding: 2px;
+}
+#maindiv .icons-sep:hover {
+    color: var(--maincolor);
+}
+#maindiv .ic{
+    font-size: 26px;
+}
+
+
+#maindiv .link-hover{
+    color: #212529;
+    transition: all 0.5s;
+}
+#maindiv .link-hover:hover{
+    color: var(--maincolor);
+}
+
+#Testimonial .line-header h2{
+    display: inline;
+    position: relative;
+ }
+#Testimonial .line-header .line3{
+    position: relative;
+    z-index: 1;
+ }
+#Testimonial .line-header .line3::after{
+    content: "";
+    width:30%;
+    height: 0.5px;
+    background-color: var(--maincolor);
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    margin-inline: 32%;
+    text-align: center;
+ }
+#Testimonial .line-header .line3::before{
+    content: "";
+    width:157px;
+    height: 0.5px;
+    background-color: var(--maincolor);
+    position: absolute;
+    bottom: -15px;
+    left: 0;
+    margin-inline: 23%;
+ }
+#Testimonial .line-header h2::after{
+    content: "";
+    width:30%;
+    height: 0.5px;
+    background-color: var(--maincolor);
+    position: absolute;
+    bottom: -20px;
+    left: 0;
+    margin-inline: 32%;
+    text-align: center;
+ }
+
+
+#navbar{
+    background-color: #333333;
+}
+#navbar .font-color{
+    color: var(--maincolor) ;
+}
+#navbar .font-family{
+    font-family: "Roboto", sans-serif;
+}
+.navbar-brand:focus, .navbar-brand:hover {
+    color: var(--maincolor);
+}
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
+    color: var(--maincolor);
+}
+#navbar .nav-item .g{
+    color: rgb(255, 255, 255);
+    transition: all 1s;
+}
+#navbar .nav-item .g:hover{
+    color: var(--maincolor);
+}
+
+
+#Home{
+    width: 100%;
+    height: 100dvh;
+    background: linear-gradient(rgba(0, 0, 0, 0.767)), url('../images/slider-02.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.typing {
+  display: inline-flex;
+  overflow: hidden;
+  border-right: 2px solid white;
+  width: 0;
+  animation: move 3s steps(9) infinite ;
+}
+
+@keyframes move {
+  from { width: 0 }
+  to { width: 10ch }
+}
+.typ {
+  display: inline-flex;
+  overflow: hidden;
+ border-right: 2px solid white; 
+  width: 0;
+  animation: typ 3s steps(9) infinite ;
+}
+
+@keyframes typ {
+  from { width: 10ch }
+  to { width: 0 }
+}
+#About .border-div{
+    border: 10px  solid #555555;
+    border-radius: 2%;
+    width: 370px;
+    height: 370px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+
+}
+#About .imagecontanier{
+    background-color: blueviolet;
+    border-radius: 2%;
+    width: 370px;
+    height: 370px;
+    position: absolute;
+    top: 20px;
+    left: 25px;
+}
+#About .imagecontanier img{
+ width: 100%;
+}
+#About .layer {
+    background-color: #00000072;
+    border-radius: 2%;
+    width: 370px;
+    height: 370px;
+    position: absolute;
+    top: 20px;
+    left: 25px;
+    opacity: 0;
+}
+#About .layer:hover {
+ top: 20px;
+ opacity: 1;
+
+}
+#About .content h2::before{
+    content: "I";
+    color: var(--maincolor);
+    padding-right: 10px;
+}
+
+
+#Services{
+    background-color: #F1F1F1;
+}
+
+
+ #Services .icons-ser{
+    font-size: 30px;
+    color: var(--maincolor);
+ }
+  #Services .icons-ser{
+    font-size: 25px;
+    color: var(--maincolor);
+    transition: all 0.5s;
+ }
+ #Services .Services-content .Services-content-col{
+    background-color: #55555500;
+    margin-block:50px ;
+    box-shadow: none;
+    transition: all 0.5s;
+
+ }
+ #Services .Services-content .Services-content-col:hover{
+   /* transform: scale(1.05,1.05); */
+   background-color: white;
+   box-shadow: 0.1px  0.1px ;
+ }
+#Services .Services-content .Services-content-col:hover .icons-ser {
+   transform: scale(1.5,1.5);
+ }
+#information{
+    background-color:#F1F1F1;
+}
+
+#Testimonial .Client_Feedback .child{
+    width: 58%;
+    border-radius: 5px;
+    background: linear-gradient(135deg, var(--maincolor) 20%, #F1F1F1 15% )
+}
+
+#Client_Feedback .child-image img{
+    border: 1px solid;
+    border-radius: 50%;
+}
+
+#maindiv .btn-col{
+    background-color: #676565;
+    width: 13px;
+    height: 12px;
+    border-radius: 50%;
+    
+}
+#Blog{
+    background-color: #F1F1F1;
+}
+#endsection{
+    background-color: #333333;
+}
+
+#Blog .line-header h2{
+    display: inline;
+    position: relative;
+ }
+#Blog .line-header .line3{
+    position: relative;
+    z-index: 1;
+ }
+#Blog .line-header .line3::after{
+    content: "";
+    width:30%;
+    height: 0.5px;
+    background-color: var(--maincolor);
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    margin-inline: 32%;
+    text-align: center;
+ }
+
+#Blog .line-header .line3::before{
+    content: "";
+    width:120px;
+    height: 0.5px;
+    background-color: var(--maincolor);
+    position: absolute;
+    bottom: -15px;
+    left: 0;
+    margin-inline: 6%;
+ }
+#Blog .line-header h2::after{
+    content: "";
+    width:30%;
+    height: 0.5px;
+    background-color: var(--maincolor);
+    position: absolute;
+    bottom: -20px;
+    left: 0;
+    margin-inline: 32%;
+    text-align: center;
+ }
+
+ #navbar .nav-link.active{
+    background-color: transparent;
+    color: var(--maincolor);
+ }
+
+ #endsection .a-endsec{
+    text-decoration: none;
+    transition: all 0.5s;
+ }
+ #endsection .a-endsec:hover{
+    text-decoration: underline;
+ }
+ #maindiv .tex{
+    border-style:dashed ;
+ }
